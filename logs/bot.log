@@ -1,0 +1,30 @@
+2025-06-10 14:22:03 [INFO] Placing MARKET BUY order for 0.01 BTCUSDT
+2025-06-10 14:22:03 [DEBUG] Sending order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1749558123441, 'signature': 'a3f9c812...'}
+2025-06-10 14:22:04 [DEBUG] Raw response status: 200
+2025-06-10 14:22:04 [DEBUG] Raw response body: {"orderId":3742981,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"abc123","price":"0","avgPrice":"67432.10","origQty":"0.01","executedQty":"0.01","cumQty":"0.01","cumQuote":"674.3210","timeInForce":"GTC","type":"MARKET","side":"BUY"}
+2025-06-10 14:22:04 [INFO] Order placed successfully. ID: 3742981, Status: FILLED
+
+2025-06-10 14:25:11 [INFO] Placing LIMIT SELL order for 0.01 BTCUSDT at price 68000.0
+2025-06-10 14:25:11 [DEBUG] Sending order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'timestamp': 1749558311872, 'price': 68000.0, 'timeInForce': 'GTC', 'signature': 'b7e2d441...'}
+2025-06-10 14:25:12 [DEBUG] Raw response status: 200
+2025-06-10 14:25:12 [DEBUG] Raw response body: {"orderId":3742995,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"xyz789","price":"68000","avgPrice":"0","origQty":"0.01","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","side":"SELL"}
+2025-06-10 14:25:12 [INFO] Order placed successfully. ID: 3742995, Status: NEW
+2026-06-01 19:38:09 [INFO] Placing MARKET BUY order for 0.01 BTCUSDT
+2026-06-01 19:38:09 [DEBUG] Sending order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1780322889665, 'signature': '68faeade414e1478cc812ecb5f8da33266e50700a98ca82d361dfa35ac7921a9'}
+2026-06-01 19:38:11 [DEBUG] Raw response status: 200
+2026-06-01 19:38:11 [DEBUG] Raw response body: {"orderId":13702210338,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"a1MIC1yil276PeNaiuzABd","price":"0.00","avgPrice":"0.00","origQty":"0.0100","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTime":1780322890994}
+2026-06-01 19:38:11 [INFO] Order placed successfully. ID: 13702210338, Status: NEW
+2026-06-01 19:38:11 [INFO] Order completed successfully
+2026-06-01 19:38:55 [INFO] Placing LIMIT SELL order for 0.01 BTCUSDT at price 68000.0
+2026-06-01 19:38:55 [DEBUG] Sending order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'timestamp': 1780322935742, 'price': 68000.0, 'timeInForce': 'GTC', 'signature': 'c1cc612a21b4781325ef887605b5b0423d0ae1d0b5f98288703f448cd4cb8e3b'}
+2026-06-01 19:38:56 [DEBUG] Raw response status: 400
+2026-06-01 19:38:56 [DEBUG] Raw response body: {"code":-4024,"msg":"Limit price can't be lower than 68161.75."}
+2026-06-01 19:38:56 [ERROR] Binance API error -4024: Limit price can't be lower than 68161.75.
+2026-06-01 19:38:56 [ERROR] HTTP error: 400 Client Error: Bad Request for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=SELL&type=LIMIT&quantity=0.01&timestamp=1780322935742&price=68000.0&timeInForce=GTC&signature=c1cc612a21b4781325ef887605b5b0423d0ae1d0b5f98288703f448cd4cb8e3b
+2026-06-01 19:38:56 [ERROR] Order failed: API Error -4024: Limit price can't be lower than 68161.75.
+2026-06-01 19:42:31 [INFO] Placing LIMIT BUY order for 0.01 BTCUSDT at price 70000.0
+2026-06-01 19:42:31 [DEBUG] Sending order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.01, 'timestamp': 1780323151323, 'price': 70000.0, 'timeInForce': 'GTC', 'signature': 'b121bed46500c1d543c63c43ce680b7d7258867f8f18565ab68841d64c1379a3'}
+2026-06-01 19:42:32 [DEBUG] Raw response status: 200
+2026-06-01 19:42:32 [DEBUG] Raw response body: {"orderId":13702493228,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"O1LnNbzck6oYoFOdpQV2cx","price":"70000.00","avgPrice":"0.00","origQty":"0.0100","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTime":1780323152311}
+2026-06-01 19:42:32 [INFO] Order placed successfully. ID: 13702493228, Status: NEW
+2026-06-01 19:42:32 [INFO] Order completed successfully
